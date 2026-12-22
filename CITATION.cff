@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "ltee-project"
+abstract: "Variant calling on LTEE E. coli samples"
+type: software
+authors:
+  - given-names: "dina"
+    family-names: "stark"
+    email: "dinaaamaliah@gmail.com"
+repository-code: "https://github.com/Dinaliah/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-22"
